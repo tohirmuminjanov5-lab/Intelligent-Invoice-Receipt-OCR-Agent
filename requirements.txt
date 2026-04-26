@@ -1,0 +1,6 @@
+streamlit
+pymupdf
+pillow
+pytesseract
+pyzbar
+rapidocr-onnxruntime
